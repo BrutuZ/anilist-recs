@@ -3,7 +3,7 @@
   "sideEffects": false,
   "dependencies": {
     "esbuild": "~0.28.0",
-    "select2": "~4.1.0-rc.0",
+    "select2": "~4.2.0",
     "typescript": "~7.0.0"
   },
   "devDependencies": {
